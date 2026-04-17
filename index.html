@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divyanshi Rathore | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">DR<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag">&lt; Hello, World! /&gt;</p>
+      <h1 class="hero-name">Divyanshi<br/><span class="accent">Rathore</span></h1>
+      <p class="hero-role">Full Stack Developer <span class="blink">_</span></p>
+      <p class="hero-sub">B.Tech CSE @ MLSU Udaipur &bull; 4th Semester &bull; Jodhpur, Rajasthan</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/Divyanshi83" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/divyanshi-rathore-b258a93a2" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://leetcode.com/u/Divyanshi_83/" target="_blank"><i class="fas fa-code"></i></a>
+        <a href="mailto:divirathore639@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="file-name">about_me.cpp</span>
+        </div>
+        <pre class="code-card-body"><span class="kw">#include</span> <span class="str">&lt;iostream&gt;</span>
+<span class="kw">using namespace</span> std;
+
+<span class="kw">int</span> <span class="fn">main</span>() {
+  string name    = <span class="str">"Divyanshi"</span>;
+  string role    = <span class="str">"Developer"</span>;
+  string uni     = <span class="str">"MLSU Udaipur"</span>;
+  <span class="kw">int</span>    semester = <span class="num">4</span>;
+  bool   learning = <span class="kw">true</span>;
+
+  cout &lt;&lt; <span class="str">"Hello, I am "</span>
+       &lt;&lt; name &lt;&lt; endl;
+  cout &lt;&lt; <span class="str">"Always learning: "</span>
+       &lt;&lt; learning &lt;&lt; endl;
+
+  <span class="kw">return</span> <span class="num">0</span>;
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <h2 class="section-title">About <span class="accent">Me</span></h2>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <div class="avatar-inner">DR</div>
+          </div>
+          <div class="avatar-tags">
+            <span class="tag">C++</span>
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>Hey! I'm <strong>Divyanshi Rathore</strong>, a Computer Science Engineering student at <strong>Mohanlal Sukhadia University, Udaipur</strong> currently in my 4th semester.</p>
+          <p>I'm passionate about building things — from elegant web interfaces to solid backend logic. I love solving problems, writing clean code, and learning something new every day.</p>
+          <p>When I'm not coding, I'm practising DSA on LeetCode or exploring new concepts in DBMS and operating systems.</p>
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-label">Degree</span><span class="info-val">B.Tech CSE</span></div>
+            <div class="info-item"><span class="info-label">University</span><span class="info-val">MLSU, Udaipur</span></div>
+            <div class="info-item"><span class="info-label">Semester</span><span class="info-val">4th (2024–Present)</span></div>
+            <div class="info-item"><span class="info-label">Location</span><span class="info-val">Jodhpur, Rajasthan</span></div>
+          </div>
+          <a href="mailto:divirathore639@gmail.com" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills section-pad">
+    <div class="container">
+      <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>C++</span><span>C</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-brain"></i></div>
+          <h3>Concepts</h3>
+          <div class="skill-tags">
+            <span>Data Structures</span><span>Algorithms</span><span>OOP</span><span>DBMS</span><span>File Handling</span><span>OS Basics</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools</h3>
+          <div class="skill-tags">
+            <span>VS Code</span><span>Git</span><span>GitHub</span><span>LeetCode</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3>Coursework</h3>
+          <div class="skill-tags">
+            <span>DSA</span><span>OOP</span><span>Problem Solving in C</span><span>DBMS</span><span>Computer Networks</span><span>OS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section-pad">
+    <div class="container">
+      <h2 class="section-title">My <span class="accent">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-label">Featured</div>
+          <div class="project-top">
+            <i class="fas fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/Divyanshi83" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Student Record Management System</h3>
+          <p>A console-based DBMS project in C++ with SQL integration. Supports full CRUD operations with a normalized relational schema, aggregate SQL queries, and persistent file storage.</p>
+          <div class="project-tech"><span>C++</span><span>SQL</span><span>File Handling</span><span>DBMS</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <i class="fas fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/Divyanshi83/Console-Calculator" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Menu-Driven Calculator</h3>
+          <p>A console calculator in C++ supporting arithmetic and modulus operations with switch-case logic, continuous user interaction loops, and division-by-zero error handling.</p>
+          <div class="project-tech"><span>C++</span><span>Control Flow</span><span>Error Handling</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <i class="fas fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/Divyanshi83/Temperature-Converter" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Temperature Converter</h3>
+          <p>A menu-driven C++ program that converts values between Celsius, Fahrenheit, and Kelvin using switch-case structures and loop-based execution for repeated use.</p>
+          <div class="project-tech"><span>C++</span><span>Switch-Case</span><span>Loops</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <i class="fas fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://leetcode.com/u/Divyanshi_83/" target="_blank"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>DSA Practice — LeetCode</h3>
+          <p>Actively solving 50+ problems covering arrays, strings, linked lists, stacks, queues, and recursion. Practising sliding window, two-pointer, and divide-and-conquer techniques.</p>
+          <div class="project-tech"><span>C++</span><span>DSA</span><span>Algorithms</span><span>Complexity</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <i class="fas fa-folder-open project-folder"></i>
+            <div class="project-links">
+              <a href="https://github.com/Divyanshi83" target="_blank"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3>Academic DS Programs</h3>
+          <p>Collection of C++ programs implementing core data structures — stacks, queues, linked lists — and OOP concepts including classes, inheritance, and encapsulation.</p>
+          <div class="project-tech"><span>C++</span><span>OOP</span><span>Data Structures</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section-pad">
+    <div class="container">
+      <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+      <p class="contact-sub">I'm always open to new opportunities, collaborations, or just a friendly chat about code!</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <span class="c-label">Email</span>
+              <a href="mailto:divirathore639@gmail.com">divirathore639@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <span class="c-label">Phone</span>
+              <a href="tel:+917851963016">+91-7851963016</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <span class="c-label">Location</span>
+              <span>Jodhpur, Rajasthan</span>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/Divyanshi83" target="_blank" class="social-btn"><i class="fab fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/divyanshi-rathore-b258a93a2" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            <a href="https://leetcode.com/u/Divyanshi_83/" target="_blank" class="social-btn"><i class="fas fa-code"></i> LeetCode</a>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed &amp; Built by <span class="accent">Divyanshi Rathore</span> &bull; 2025</p>
+    <p class="footer-sub">B.Tech CSE &bull; MLSU Udaipur</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
